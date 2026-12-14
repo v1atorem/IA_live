@@ -4,7 +4,8 @@
   var PAGES = [
     {href:'./',           file:'index.html',  label:'Разбор направлений'},
     {href:'report.html',  file:'report.html', label:'Аналитика лидов'},
-    {href:'audit.html',   file:'audit.html',  label:'Аудит креативов'}
+    {href:'audit.html',   file:'audit.html',  label:'Аудит креативов'},
+    {href:'fest.html',    file:'fest.html',   label:'Christmas Fest'}
   ];
   var css = '.ianav{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:6px;margin:0 0 4px;background:var(--surface,#fff);'
     + 'border:1px solid var(--border,#e2e7ed);border-radius:12px;font:500 13.5px "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif}'
